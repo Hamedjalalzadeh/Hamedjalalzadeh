@@ -1,5 +1,15 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=100&size=30&pause=1000&center=true&vCenter=true&width=439&height=60&lines=Ich+bin+Hamed+)](https://git.io/typing-svg)
+# Hi, I'm Hamed 👋
 
----
+Video editor and motion graphic designer, moving into **network engineering**.
 
+## What I'm doing now
+- 🔧 Building Cisco CCNA labs in Packet Tracer (diagrams + configs)
+- 🐧 Learning Linux basics
+- 🇩🇪 Learning German (B1 → B2) and English
+- 🎯 Goal: IT apprenticeship (Fachinformatiker Systemintegration) in Germany
 
+## Projects
+- **ccna-labs**: my network labs with topology diagrams and config files (coming soon)
+
+## Contact
+- LinkedIn: (add later)
