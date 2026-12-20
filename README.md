@@ -1,15 +1,13 @@
 # Hi, I'm Hamed 👋
+Video editor moving into network engineering.
 
-Video editor and motion graphic designer, moving into **network engineering**.
-
-## What I'm doing now
-- 🔧 Building Cisco CCNA labs in Packet Tracer (diagrams + configs)
-- 🐧 Learning Linux basics
-- 🇩🇪 Learning German (B1 → B2) and English
-- 🎯 Goal: IT apprenticeship (Fachinformatiker Systemintegration) in Germany
+## Currently learning
+- Cisco CCNA (labs in Packet Tracer)
+- Linux basics
+- German (B1 → B2) and English
 
 ## Projects
-- **ccna-labs**: my network labs with topology diagrams and config files (coming soon)
+- ccna-labs: my network labs with diagrams and configs
 
 ## Contact
-- LinkedIn: (add later)
+LinkedIn: <your link>
