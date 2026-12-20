@@ -15,3 +15,22 @@ Video editor moving into network engineering.
 ## Contact
 LinkedIn: <your link>
 
+
+
+
+
+
+
+[ کامپیوتر (PC) ]
+       │
+       ├── پچ کورد کوتاه (Patch Cord)
+       ▼
+[ کیستون روی دیوار/ترانک (Keystone Jack) ]
+       │
+       ├── کابل اصلی داخل دیوار یا داکت (Permanent Link)
+       ▼
+[ پچ پنل داخل رک (Patch Panel) ]
+       │
+       ├── پچ کورد رک (Rack Patch Cord)
+       ▼
+[ سوئیچ شبکه (Switch) ]
